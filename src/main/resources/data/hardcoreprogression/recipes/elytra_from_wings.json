@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    {
+      "item": "hardcoreprogression:elytra_wing"
+    },
+    {
+      "item": "hardcoreprogression:elytra_wing"
+    }
+  ],
+  "result": {
+    "item": "minecraft:elytra",
+    "count": 1
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 100,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "hardcoreprogression:raw_gold_shard"
+  },
+  "result": "hardcoreprogression:gold_shard"
+}

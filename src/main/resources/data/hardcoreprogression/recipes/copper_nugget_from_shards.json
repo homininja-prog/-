@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "SS",
+    "SS"
+  ],
+  "key": {
+    "S": {
+      "item": "hardcoreprogression:copper_shard"
+    }
+  },
+  "result": {
+    "item": "hardcoreprogression:copper_nugget",
+    "count": 1
+  }
+}
